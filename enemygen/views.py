@@ -185,7 +185,7 @@ def enemy_template(request, enemy_template_id):
 def race(request, race_id):
     template = 'race.html'
     context = get_context(request)
-    context['race'] = Race.objects.get(id=race_id)
+    context['race'] = get_object_or_404(Race, id=race_id)
     if context['race'].owner != request.user:
         template = 'race_read_only.html'
     return render(request, template, context)
