@@ -9,6 +9,9 @@ DATABASES = {
         'NAME': 'mythras_eg',
         'USER': 'mythras_eg',
         'PASSWORD': '',
+        'OPTIONS': {
+            'charset': 'utf8mb3',
+        },
     }
 }
 
